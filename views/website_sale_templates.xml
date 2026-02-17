@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="product_historical_price" inherit_id="website_sale.product_price" name="Historical Price Display">
+        <xpath expr="//div[@name='product_price_container']" position="after">
+            <div t-if="product.lowest_price_30_days and product.lowest_price_30_days &lt; product.list_price" class="mt-2 text-muted small historical_price_container">
+                <span>30 päivän alin hinta: </span>
+                <span t-out="product.lowest_price_30_days" 
+                      t-options="{'widget': 'monetary', 'display_currency': website.currency_id}"/>
+            </div>
+        </xpath>
+    </template>
+</odoo>

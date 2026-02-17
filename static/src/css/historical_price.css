@@ -1,0 +1,16 @@
+.historical_price_container {
+    padding: 0.5rem 0;
+    border-top: 1px dashed #dee2e6;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.historical_price_container span:first-child {
+    font-weight: 500;
+}
+
+.historical_price_container .oe_currency_value {
+    color: #333;
+    font-weight: 600;
+}
